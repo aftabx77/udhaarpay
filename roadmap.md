@@ -1,0 +1,4 @@
+- [x] Add guest-mode storage and instant email/password signup without confirmation.
+- [x] Add a public UPI payment page with QR code and clickable payment links in reminders.
+- [x] Run targeted tests and verify guest and payment flows in the preview.
+- [x] Add customer self-confirmation with a narrowly scoped database update, UTR/time, receipt, and paid-row display.
