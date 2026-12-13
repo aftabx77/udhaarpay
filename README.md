@@ -7,9 +7,9 @@ Built for Rack It Up 2026 | Track: Local Business & Commerce
 🚀 Live Links
 
 • 🌐 Live Deployed App:https://udhaarpay-ten.vercel.app (Supports instant Guest Mode — no sign-up required!)
-• 🎥 3-Minute Demo Video:
+• 🎥 1-Minute Demo Video:
 
- YOUR_DEMO_VIDEO_LINK_HERE
+ https://youtube.com/shorts/8VAYyPitf0I?si=HyddLg3PdQ3_x6zJ
 
 • 💻 GitHub Repository: https://github.com/aftabx77/udhaarpay
 
